@@ -32,7 +32,7 @@ $currentSeo = $seo[$page] ?? [
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Bestday Safaris">
 
-    <!-- Favicon -->
+    <!-- Favicon icon-->
     <link rel="icon" type="image/x-icon" href="assets/images/bds-logo.png">
 
     <!-- LCP image preload (dynamic) -->
