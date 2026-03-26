@@ -1,6 +1,226 @@
 section.welcome-sec {
     width: 100%;
     position: relative;
+    padding: 80px 0px;
+}
+.safari-landing-welcome {
+    width: 80%;
+    margin: 0 auto;
+    text-align: center;
+}
+.safari-card-box {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    overflow: hidden;
+    text-decoration: none;
+    box-shadow: 0 1px 5px #9fa7b133;
+}
+ul.tour-hiegt-points {
+    width: 100%;
+    position: relative;
+    display: flex;
+    list-style: none;
+    justify-content: flex-start;
+    padding: 0px;
+    gap: 10px;
+}
+ul.tour-hiegt-points li {
+    padding: 4px 8px;
+    font-size: 11px;
+    border-radius: 24px;
+    border: 1px solid #bdbcc2;
+}
+ul.tour-hiegt-points li:nth-child(1) {
+    background: #5242b81a;
+}
+ul.tour-hiegt-points li:nth-child(2) {
+    background: #f8efda;
+}
+ul.tour-hiegt-points li:nth-child(3) {
+    background: #fbefef;
+}
+ul.tour-hiegt-points li:nth-child(4) {
+    background: #fcf5eb;
+}
+.safari-card-details h3 {
+    font-size: clamp(16px, 1.5vw, 19px);
+    margin: 15px 0;
+}
+.pack-pricebox {
+    display: flex;
+    align-items: center;
+    padding: 0px;
+    margin: 0px;
+    justify-content: space-between;
+}
+.pack-pricebox h4 {
+    font-size: clamp(14px, 1.2vw, 16px);
+    padding: 0px;
+    margin: 0px;
+}
+.pack-pricebox h4 span {
+    color: #cc950d;
+}
+.safari-card-details {
+    width: 100%;
+    padding: 25px;
+}
+.safari-card-pic {
+    overflow: hidden;
+}
+.safari-card-box a {
+    text-decoration: none;
+    color: inherit;
+}
+.safari-card-box:hover img{
+    transform: scale(1.1);
+    transition: .5s;
+}
+.safari-card-box:hover h3 {
+    text-decoration: underline;
+     text-decoration-color: #f8b712;
+    text-underline-offset: 4px;
+    text-decoration-thickness: 2px; 
+}
+.safari-filder-box {
+    width: 100%;
+    margin-top: 70px;
+}
+/* ====filter and pegination css=== */
+.filter-box {
+    background: #f8f8f8;
+    padding: 20px;
+    border-radius: 6px;
+}
+.result-count {
+    font-size: 13px;
+    color: #555;
+    margin-bottom: 15px;
+}
+.filter-box h5 {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+.filter-group {
+    margin-bottom: 20px;
+}
+.filter-group label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+.form-range {
+    width: 100%;
+    accent-color: #f6b512;
+}
+.range-values {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    margin-top: 5px;
+}
+.check-box {
+    font-size: 13px;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+.check-box input {
+    accent-color: #f6b512;
+}
+.check-box span {
+    color: #999;
+}
+.filter-box hr {
+    margin: 20px 0;
+}
+.pagination .page-link {
+    color: #000;
+    margin: 0 7px;
+    border-radius: 4px;
+    border: 1px solid #f6b512;
+    font-size: 12px;
+    padding: 3px 13px;
+}
+.pagination .page-item.active .page-link {
     background: #f6b512;
-    padding: 30px;
+    color: #fff;
+}
+.pagination .page-link:hover {
+    background: #f6b512;
+    color: #fff;
+}
+span.showing-pack {
+    color: #f6b512;
+    font-weight: 900;
+    font-size: 15px;
+    padding: 0px 4px;
+}
+#priceRange::-webkit-slider-thumb,
+#dayRange::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 18px;
+    height: 18px;
+    background: #f6b512;
+    border-radius: 50%;
+    cursor: pointer;
+    border: none;
+}
+#priceRange::-moz-range-thumb,
+#dayRange::-moz-range-thumb {
+    width: 18px;
+    height: 18px;
+    background: #f6b512;
+    border-radius: 50%;
+    cursor: pointer;
+    border: none;
+}
+
+/* ====SAFARI CTA ===*/
+.safari-cta-box {
+    width: 100%;
+    position: relative;
+    background: #333333;
+    padding: 20px;
+    border-radius: 30px;
+    border-left: 8px solid #f6b512;
+}
+.safari-cta-box .row {
+    display: flex;
+    align-items: center;
+}
+.cta-sa-cont h6 {
+    color: #ffff;
+    font-size: 20px;
+    padding-bottom: 15px;
+}
+.cta-sa-cont h4 {
+    color: #d8d8d8;
+    text-transform: uppercase;
+    font-size: 12px;
+}
+.cta-sa-cont p{
+    color:#fff;
+    margin: 0;
+    padding: 0;
+}
+.cta-sa-btn h4 {
+    color: #d8d8d8;
+    text-transform: uppercase;
+    font-size: 12px;
+}
+.cta-sa-btn p {
+    color:#fff;
+}
+.cta-sa-btn {
+    padding-left: 38px;
+}
+.cta-sa-btn p span {
+    color: #f6b512;
+    padding: 0px 5px;
 }
