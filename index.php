@@ -52,7 +52,7 @@ $currentSeo = $seo[$page] ?? [
         <link rel="stylesheet" href="assets/css/global.css">
     </noscript>
 
-    <!-- Page-specific CSS (dynamic, non-blocking) -->
+    <!-- Page-specific css add (dynamic, non-blocking) -->
     <?php
     foreach ($css as $file => $pages) {
         if (in_array($page, $pages)) {
