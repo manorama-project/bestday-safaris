@@ -1,12 +1,16 @@
+header.bestday-head.optinal-heder {
+    background: #333333;
+}
+header.bestday-head.optinal-heder  ul.navbar-nav.ms-auto li a.nav-link.active {
+    color: #fff0ca;
+}
+header.bestday-head.optinal-heder  ul.navbar-nav.ms-auto li a{
+    color:#fff;
+}
 section.welcome-sec {
     width: 100%;
     position: relative;
     padding: 80px 0px;
-}
-.safari-landing-welcome {
-    width: 80%;
-    margin: 0 auto;
-    text-align: center;
 }
 .safari-card-box {
     position: relative;
@@ -195,8 +199,8 @@ span.showing-pack {
     align-items: center;
 }
 .cta-sa-cont h6 {
-    color: #ffff;
-    font-size: 20px;
+    color: #fff;
+    font-size: clamp(14px, 2vw, 20px); 
     padding-bottom: 15px;
 }
 .cta-sa-cont h4 {
@@ -224,3 +228,307 @@ span.showing-pack {
     color: #f6b512;
     padding: 0px 5px;
 }
+
+/* ==== tab Design css=== */
+.way-to-explore-details .explore-image {
+    height: 100%;
+}
+.way-to-explore-details .explore-content {
+    height: 100%;
+}
+.way-to-explore-details img {
+    display: block;
+}
+.align-items-stretch {
+    align-items: center !important;
+    display: flex;
+}
+.new-tab-sdesig-box {
+    width: 100%;
+    position: relative;
+    display: flex;
+    list-style: none;
+    border: 1px solid #9a8d8d;
+    margin: 0px;
+    padding: 0px;
+}
+.new-tab-sdesig-box li {
+    width: 100%;
+    border-right: 1px solid #9a8d8d;
+}
+.new-tab-sdesig-box li button{
+    width: 100%;
+    text-align: center;
+     padding: 10px;
+}
+.nav-pills .nav-link {
+min-width: 100%;
+border-radius: 0px
+}
+.nav-pills .nav-link.active {
+    background: #333333;
+    min-width: 100%;
+    border-radius: 0px
+}
+.way-to-explore-details {
+    background: #fcf5eb;
+    overflow: hidden;
+}
+.way-to-explore-details .explore-content h2 {
+    font-size: clamp(18px, 2vw, 25px); 
+    margin: 10px 0;
+}
+.way-to-explore-details .explore-content h6 {
+    font-size: 12px;
+}
+
+/* ==when to visit ===*/
+section.when-to-visit-sec {
+    width: 100%;
+    background: #fffbf3;
+    padding: 80px 0px;
+    margin-top: 80px;
+}
+.best-time-month-box.mt-5.mb-5 {
+    width: 100%;
+    position: relative;
+    background: #fff;
+    padding: 25px;
+}
+.best-time-month-box ul {
+    padding: 0px;
+    margin: 0px;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+.best-time-month-box ul li {
+    width: 100%;
+    border: 1.7px solid #dadada;
+    text-align: center;
+    font-size: 14px;
+    padding: 10px;
+    position: relative;
+}
+.best-time-month-box ul li i {
+    position: absolute;
+    top: 2px;
+    right: 5px;
+    color: #f6b512;
+}
+.best-season {
+    border: 1.7px solid #f6b512 !important;
+    background: #fcf5eb;
+}
+.mid-season {
+    background: #edecf8;
+    border: 1.7px solid #b0afae !important;
+}
+.best-season-card-box {
+    width: 100%;
+    position: relative;
+    background: #fff4e0;
+    padding: 15px;
+    border: 1.7px solid #f6b512 !important;
+}
+.best-season-card-box h4 {
+    width: 100%;
+    position: relative;
+    font-size: clamp(14px, 1.5vw, 18px); 
+}
+.best-season-card-box h4 i {
+    position: absolute;
+    right: 0;
+    color: #f6b512;
+}
+.best-season-card-box ul {
+    padding: 0px;
+    margin: 0px;
+    list-style: none;
+}
+.best-season-card-box ul li {
+    width: 100%;
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+.best-season-card-box h6 {
+    width: 100%;
+    position: relative;
+    font-size: clamp(11px, 1.5vw, 14px);
+}
+.best-season-card-box h6 span {
+    position: absolute;
+    right: 0;
+    background: #333333;
+    padding: 3px 10px;
+    color: #ffffff;
+    font-size: 12px;
+}
+.best-season-card-box h5 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+.best-season-card-box.bg-best-white {
+    background: #fff;
+    border: 1.7px solid #d3d1e2 !important;
+}
+
+/* ====Travel Style slider ===*/
+section.travel-style-sec {
+    width: 100%;
+    position: relative;
+    padding: 80px 0px;
+    background: #000000;
+}
+.travel-style-slider .slider-viewport {
+    overflow: hidden;
+    width: 100%;
+}
+.travel-style-slider .slider-track {
+    display: flex;
+    transition: transform 0.5s ease;
+}
+.travel-style-slider .slide {
+    flex: 0 0 60%;
+    margin: 0 20px;
+    opacity: 0.6;
+    transition: all 0.5s ease;
+    position: relative;
+}
+.travel-style-slider .slide:before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0; 
+    width: 100%;
+    height: 31%;
+    background: linear-gradient(to bottom, #000000 0%, rgba(36, 36, 36, 0) 100%);
+    z-index: 1;
+}
+.travel-style-slider .slide.active {
+    opacity: 1;
+}
+.travel-style-slider .slide img {
+    border-radius: 10px;
+}
+.travel-style-slider .slider-content {
+    position: absolute;
+    top: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #fff;
+}
+.travel-style-slider .nav {
+    position: absolute;
+    top: 65%;
+    transform: translateY(-50%);
+    background: rgb(246 181 18);
+    border: none;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+}
+.travel-style-slider .prev { left: 20px; }
+.travel-style-slider .next { right: 20px; }
+
+.top-con-style {
+    width: 100%;
+    position: absolute;
+    top: 0;
+    text-align: center;
+    padding: 30px 80px;
+    color: #fff;
+    z-index: 5;
+}
+.top-con-style h3{
+    color: #fff;
+}
+/* ===white linkdetais para sec== */
+section.white-how-plan-sec {
+    width: 100%;
+    position: relative;
+    padding: 80px 0px;
+}
+ul.linkking-para-box-list {
+    padding: 0;
+    width: 100%;
+    position: relative;
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 10px;
+    row-gap: 5px;
+    list-style: none;
+}
+ul.linkking-para-box-list li::after {
+    content: "|";
+    margin-left: 10px;
+    color: #f6b512;
+}
+ul.linkking-para-box-list li:last-child::after {
+    content: "";
+}
+.white-yellow-text-box h2 {
+    font-size: clamp(22px, 3vw, 32px); 
+    padding: 0;
+    margin-bottom: 20px;
+}
+
+/* ====Travel Guide Section=== */
+.travel-guide-slider .travel-guide-card {
+    border-radius: 10px;
+    overflow: hidden;
+    background: #fff4e0;
+    height: 100%;
+}
+.travel-guide-slider .travel-guide-pic img {
+    height: 220px;
+    object-fit: cover;
+}
+.travel-guide-slider .travel-guide-para {
+    padding: 15px;
+}
+.travel-guide-slider .travel-guide-para h6 {
+    font-size: 12px;
+    text-transform: uppercase;
+    color: #888;
+    margin-bottom: 5px;
+}
+.travel-guide-slider .travel-guide-para h4 {
+    font-size: 16px;
+    margin: 0;
+}
+.travel-guide-slider .carousel-control-prev,
+.travel-guide-slider .carousel-control-next {
+    width: 40px;
+    height: 40px;
+    background: rgb(246 181 18);
+    border-radius: 50%;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.travel-guide-slider .travel-guide-card a {
+    text-decoration: none;
+}
+.travel-guide-pic {
+    width: 100%;
+    overflow: hidden;
+}
+.travel-guide-slider .travel-guide-card:hover h4 {
+color:#f6b512;
+}
+.travel-guide-slider .travel-guide-card:hover img{
+ transform: scale(1.1);
+ transition: 0.5s;
+}
+
+
