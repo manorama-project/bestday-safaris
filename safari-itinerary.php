@@ -3,7 +3,6 @@ $lcp_image = "assets/images/safari-itinerary-banner.webp";
 include_once 'includes/header.php';
 ?>
 <main>
-
     <section class="hero-sec">
         <img src="assets/images/safari-itinerary-banner.webp" class="w-100 img-fluid" alt="Bestday Safaris" title="Bestday Safaris" idth="1920" height="800" fetchpriority="high" loading="eager">
         <div class="banner-tiitle">
